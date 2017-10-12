@@ -12,3 +12,5 @@ oppure il mio,![esempio:](https://github.com/pigreco/logo_QGIS_3ITA/blob/master/
 
 
 Successivamente, appena deciso il logo e create le varie configurazioni in termini di colore e dimensione, mi piacerebbe che si creasse un repo - con tutti i file - e si condividesse a tutta la comunità attraverso il plugin [Resource Sharing](https://plugins.qgis.org/plugins/qgis_resource_sharing/)
+
+Pigrecoinfinito aka Totò
