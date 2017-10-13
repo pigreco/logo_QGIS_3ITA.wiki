@@ -27,6 +27,8 @@ oppure questo,
 
 Successivamente, appena deciso il logo e create le varie configurazioni in termini di colore e dimensione, creeremo un repo - con tutti i file - in modo da condividerli con tutta la comunità attraverso il plugin [Resource Sharing](https://github.com/pigreco/logo_QGIS_3ITA/wiki/Plugin-Resource-sharing) che permettera di usare i loghi direttamente in QGIS.
 
+# [Proposte](https://github.com/pigreco/logo_QGIS_3ITA/wiki/Proposte)
 
 
-Pigrecoinfinito aka Totò
+
+`Pigrecoinfinito` aka Totò
