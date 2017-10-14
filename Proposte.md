@@ -10,9 +10,6 @@
 
 <img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/slarosa/qgis-logo3_ITA.svg" width=200>
 
-## `logo corona`
-
-<img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/aborruso/qgis-logo3_ITA.svg" width=200>
 
 
 
