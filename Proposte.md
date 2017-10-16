@@ -15,7 +15,7 @@
 
 ***
 
-## [Sondaggio (Votate!!!)](https://docs.google.com/forms/d/e/1FAIpQLSfATZsCO15Pfm_3YESmwLCzPoMjFV-djDTSTgTmeNgdAOOO4A/viewform)
+
 
 
 
