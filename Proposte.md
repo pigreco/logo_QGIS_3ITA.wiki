@@ -17,8 +17,9 @@
 <img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/spaziani/qgis-logo3_IT.svg" width=200>
 
 
+## `logo pedice` IT
 
-
+<img src = "https://github.com/ivanogiuliano/LogoQgis/blob/master/LogoSigla_.jpg" width=250>
 
 
 
