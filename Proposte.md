@@ -21,5 +21,7 @@
 
 <img src = "https://github.com/ivanogiuliano/LogoQgis/blob/master/LogoSigla_.jpg" width=250>
 
+## `logo stivale`
 
+<img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/slarosa/qgis-logo3_ITA.svg" width=200>
 
