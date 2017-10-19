@@ -23,5 +23,5 @@
 
 ## `logo stivale`
 
-<img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/slarosa/qgis-logo3_ITA.svg" width=200>
+<img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/A_Sarretta/Alex_sarretta_Q3.svg" width=200>
 
