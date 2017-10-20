@@ -8,7 +8,7 @@
 
 ## `logo matita` ITA
 
-<img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/slarosa/qgis-logo3_ITA.svg" width=200>
+<img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/slarosa/larosa_penna_ITA.svg" width=200>
 
 
 
