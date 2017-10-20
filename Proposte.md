@@ -19,7 +19,7 @@
 
 ## `logo pedice` IT
 
-<img src = "https://github.com/ivanogiuliano/LogoQgis/blob/master/LogoSigla_.jpg" width=250>
+<img src = "https://github.com/pigreco/logo_QGIS_3ITA/blob/master/proposte/Ivano/ivano_pedice.svg" width=250>
 
 ## `logo stivale`
 
